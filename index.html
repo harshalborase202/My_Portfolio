@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshal Borase | AI/ML and Full-Stack Developer</title>
+  <meta name="description" content="Harshal Borase | AI/ML and Full-Stack Developer. Third-year B.E. IT student at Sanjivani College of Engineering, Kopargaon, building AI-powered healthcare and public-service products.">
+  <meta name="theme-color" content="#F5F1EB">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Harshal Borase | AI/ML and Full-Stack Developer">
+  <meta property="og:description" content="Third-year B.E. IT student at Sanjivani College of Engineering, Kopargaon. Building AI-powered products for healthcare and public services.">
+  <meta property="og:image" content="og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Harshal Borase — AI/ML and Full-Stack Developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Harshal Borase | AI/ML and Full-Stack Developer">
+  <meta name="twitter:description" content="Building AI-powered products for healthcare and public services.">
+  <meta name="twitter:image" content="og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Theme + preloader guard before paint (non-blocking if JS fails) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        var root = document.documentElement;
+        root.setAttribute('data-theme', theme);
+        root.classList.add('js-enabled');
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          root.classList.add('has-preloader');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <noscript>
+    <style>
+      .intro-loader { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- Thin red scroll progress bar -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Intro preloader curtain -->
+  <div id="intro-loader" class="intro-loader" aria-hidden="true">
+    <div class="intro-inner">
+      <p id="intro-name" class="intro-name">Harshal Borase</p>
+      <div class="intro-bar-track"><span id="intro-bar" class="intro-bar"></span></div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="site-header" class="site-header site-header--scrolled">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Harshal Borase</a>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-button theme-toggle-btn"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="icon-button menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <svg class="icon icon-menu" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6l-12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Home / Hero (Editorial showcase matching reference layout) -->
+    <section id="home" class="hero-showcase-section" aria-labelledby="hero-title">
+      <div class="hero-shell-wrap">
+        <div class="hero-shell">
+          <!-- Left Visual Stage -->
+          <div class="hero-stage" id="hero-stage">
+            <div class="hero-stage-top">
+              <a href="#home" class="hero-brand-pill">
+                <img src="photo.jpg" alt="Harshal Borase" width="36" height="36" decoding="async">
+                <span>Harshal</span>
+              </a>
+            </div>
+
+            <div class="hero-wordmark-wrap">
+              <span class="hero-code-tag hero-code-open" aria-hidden="true">&lt;h1&gt;</span>
+              <h1 id="hero-title" class="hero-wordmark split-heading" aria-label="Harshal Borase">HARSHAL</h1>
+              <span class="hero-code-tag hero-code-close" aria-hidden="true">&lt;/h1&gt;</span>
+            </div>
+
+            <div class="hero-character-slot">
+              <div class="hero-character" id="hero-character">
+                <picture>
+                  <source srcset="hero-portrait.webp" type="image/webp">
+                  <img src="hero-portrait.png" alt="Illustrated portrait of Harshal Borase" width="616" height="522" fetchpriority="high" decoding="async">
+                </picture>
+              </div>
+            </div>
+
+            <div class="hero-stage-footer">
+              <p class="hero-role-kicker hero-anim">AI/ML, DATA SCIENCE &amp; FULL-STACK</p>
+              <div class="hero-cta-row hero-anim">
+                <a href="#projects" class="btn-pill-white magnetic">
+                  <span>View my work</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </a>
+                <a href="#contact" class="hero-link-cta">Get in touch</a>
+              </div>
+
+              <div class="hero-meta-bar hero-anim">
+                <ul class="hero-social-mini" aria-label="External profiles">
+                  <li>
+                    <a href="https://github.com/harshalborase202" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>GitHub</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://linkedin.com/in/harshal-borase-340081340" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                      </svg>
+                      <span>LinkedIn</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="mailto:harshalborse202@gmail.com" aria-label="Send email to harshalborse202@gmail.com">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                      </svg>
+                      <span>Email</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="tel:+919359421867" aria-label="Call +91 9359421867">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                      </svg>
+                      <span>+91 9359421867</span>
+                    </a>
+                  </li>
+                </ul>
+                <span class="hero-college-note">Sanjivani COE · CGPA 8.97</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Floating Panel -->
+          <aside class="hero-aside" aria-label="Quick introduction and resume">
+            <div class="hero-aside-top">
+              <nav class="hero-aside-nav" aria-label="Quick sections">
+                <a href="#projects">Work</a>
+                <a href="#about">About</a>
+                <a href="#blog">Blog</a>
+                <a href="#contact">Contact</a>
+              </nav>
+              <button
+                type="button"
+                id="theme-toggle-hero"
+                class="icon-button theme-toggle-btn"
+                aria-label="Toggle dark mode"
+                aria-pressed="false"
+              >
+                <svg class="icon icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg class="icon icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                </svg>
+              </button>
+            </div>
+
+            <p class="hero-aside-bio hero-anim">
+              Hi, I'm <span class="accent-word">Harshal.</span> I build <span class="accent-word">AI-powered products</span> for healthcare and public services.
+            </p>
+
+            <div class="resume-box hero-anim">
+              <p class="resume-kicker">Résumé</p>
+              <p class="resume-name">Harshal Borase</p>
+              <p class="resume-role">Third-year IT Student · Sanjivani COE</p>
+              <a href="resume.pdf" class="btn-resume-pill magnetic" download="Harshal_Borase_Resume.pdf">
+                <span>Download CV</span>
+                <span class="btn-arrow-circle btn-arrow-accent" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="hero-aside-meta hero-anim">
+              <p class="aside-pdf-info">VIEW PDF · 1 PAGE</p>
+              <p class="aside-avail-label">AVAILABLE FOR INTERNSHIPS</p>
+              <p class="aside-avail-sub">AI/ML, Data Science &amp; Full-Stack</p>
+            </div>
+          </aside>
+        </div>
+
+    <!-- Editorial Statement + 3-Column Summary (matching reference flow) -->
+    <section class="section statement-section" aria-label="Introduction summary">
+      <div class="container">
+        <p class="statement-lead clip-heading">
+          Good AI products solve real bottlenecks.<br>
+          <span>I build systems people can actually use.</span>
+        </p>
+
+        <ul class="hero-tech-strip hero-anim" aria-label="Core technologies">
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>FastAPI</li>
+          <li>Python</li>
+          <li>GenAI</li>
+          <li>RAG</li>
+          <li>PostgreSQL</li>
+          <li>Docker</li>
+        </ul>
+
+        <div class="statement-pillars">
+          <div class="pillar-item">
+            <h3>What I build</h3>
+            <p>Full-stack web apps and applied AI pipelines, from preprocessing and model evaluation to FastAPI APIs and React interfaces.</p>
+          </div>
+          <div class="pillar-item">
+            <h3>Where I focus</h3>
+            <p>Healthcare intake, clinical risk screening, and public-service navigation designed for real constraints and regional users.</p>
+          </div>
+          <div class="pillar-item">
+            <h3>What I am looking for</h3>
+            <p>AI/ML, Data Science, or Software Developer internships where I can contribute to production features and learn fast.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work / Projects (Sticky Stacking Editorial Cards) -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="projects-title" class="clip-heading">Selected work <span class="count-sup">(6)</span></h2>
+            <p class="section-intro">Case studies and builds across healthcare AI, agri-tech, civic intelligence, and data science.</p>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by area">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="ai-ml" role="tab" aria-selected="false">AI / ML</button>
+            <button type="button" class="filter-btn" data-filter="data-science" role="tab" aria-selected="false">Data Science</button>
+            <button type="button" class="filter-btn" data-filter="full-stack" role="tab" aria-selected="false">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="agri-tech" role="tab" aria-selected="false">AI / Web / Agri-tech</button>
+          </div>
+        </div>
+
+        <div class="projects-stack" id="projects-track">
+          <!-- 01 / 06 MediKiosk -->
+          <article class="work-card project-card" data-category="ai-ml full-stack">
+            <div class="work-card-in">
+            <div class="work-card-info">
+              <div class="work-card-top">
+                <span class="work-index">01 / 06</span>
+                <span class="work-badge">Featured · Healthcare AI</span>
+              </div>
+              <h3>MediKiosk: AI-Powered Clinical Intake &amp; Pre-Consultation Platform</h3>
+              <p class="project-problem">
+                OPD consultations at a government hospital in Kopargaon last only 2–5 minutes, so doctors lack patient history.
+              </p>
+              <ul class="project-bullets">
+                <li>Patients record history by voice or touch in Hindi, English, and regional languages.</li>
+                <li>Gemini-powered adaptive interview with red-flag detection for symptoms like chest pain and stroke signs.</li>
+                <li>OCR turns old prescriptions and lab reports into a timeline and a one-page doctor-ready summary; consent-first, DPDP Act-aligned.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>React (Vite)</li>
+                <li>Tailwind CSS</li>
+                <li>PWA</li>
+                <li>Python</li>
+                <li>Supabase</li>
+                <li>Gemini API</li>
+                <li>Google Speech</li>
+                <li>OCR</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com/harshalborase202/Team-InnovateX" target="_blank" rel="noopener noreferrer" class="btn-pill-dark magnetic">
+                  <span>View on GitHub</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="work-card-media">
+              <div class="media-frame media-frame--contain media-frame--medikiosk" tabindex="0" role="button" aria-label="Click to expand MediKiosk screenshot preview">
+                <img
+                  id="medikiosk-preview-img"
+                  src="medikiosk-kiosk.webp"
+                  alt="MediKiosk multilingual role-selection screen for OPD Kiosk, Patient Dashboard, and Clinician Login"
+                  width="1024"
+                  height="470"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="media-switcher" role="group" aria-label="Switch MediKiosk screen preview">
+                <button type="button" class="media-tab is-active" aria-pressed="true" data-img="medikiosk-kiosk.webp" data-alt="MediKiosk multilingual role-selection screen for OPD Kiosk, Patient Dashboard, and Clinician Login">Kiosk UI</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="medikiosk-summary.webp" data-alt="MediKiosk Structured Pre-Consultation Clinical Summary in Clinician EHR">Doctor Summary</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="medikiosk-dashboard.webp" data-alt="MediKiosk patient health dashboard showing past hospital visits and ABHA linking">Patient Portal</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="medikiosk-token.webp" data-alt="MediKiosk OPD-997 token card with assigned room, doctor, and estimated wait time">OPD Token</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="medikiosk-showcase.webp" data-alt="MediKiosk 4-screen clinical intake, patient dashboard, structured doctor summary, and OPD token showcase">All Screens</button>
+              </div>
+            </div>
+            <span class="work-card-dim" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- 02 / 06 MD Agro Connect -->
+          <article class="work-card project-card" data-category="ai-ml full-stack agri-tech">
+            <div class="work-card-in">
+            <div class="work-card-info">
+              <div class="work-card-top">
+                <span class="work-index">02 / 06</span>
+                <span class="work-badge">AI / Web / Agri-tech</span>
+              </div>
+              <h3>MD Agro Connect: agri-store platform for farmers</h3>
+              <p class="project-problem">
+                Farmers need an easy way to order inputs and get crop advice in their own language.
+              </p>
+              <ul class="project-bullets">
+                <li>Product catalog for seeds, fertilizers and pesticides with filters and an English/Marathi language toggle.</li>
+                <li>AI crop advisor chatbot with Marathi/English voice input.</li>
+                <li>Cart, checkout with dynamic UPI QR or cash on delivery, and a live order-tracking stepper.</li>
+                <li>JWT authentication (HMAC-SHA256) with separate farmer and admin roles; admin portal for inventory and order dispatch.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML / CSS / JS</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MySQL</li>
+                <li>Firebase</li>
+                <li>JWT</li>
+                <li>UPI QR</li>
+                <li>Render</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://mdagroconnect.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-pill-accent magnetic">
+                  <span>Live</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </a>
+                <a href="https://github.com/harshalborase202/MDagroconnect" target="_blank" rel="noopener noreferrer" class="btn-card magnetic">GitHub</a>
+              </div>
+            </div>
+
+            <div class="work-card-media">
+              <figure class="media-figure">
+                <div class="media-frame media-frame--contain" tabindex="0" role="button" aria-label="Click to expand MD Agro Connect screenshot preview">
+                  <img
+                    id="mdagro-preview-img"
+                    src="mdagriimg/mdagro-home.webp"
+                    alt="MD Agro Connect storefront home page with Krishi Mall catalog, Marathi/English language toggle, and AI advisor"
+                    width="1024"
+                    height="477"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption class="media-caption">Home page with storefront and AI advisor</figcaption>
+              </figure>
+              <div class="media-switcher" role="group" aria-label="Switch MD Agro Connect screen preview">
+                <button type="button" class="media-tab is-active" aria-pressed="true" data-img="mdagriimg/mdagro-home.webp" data-alt="MD Agro Connect storefront home page with Krishi Mall catalog, Marathi/English language toggle, and AI advisor" data-caption="Home page with storefront and AI advisor">Storefront</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="mdagriimg/mdagro-auth.webp" data-alt="MD Agro Connect sign-in modal with separate Farmer / Customer and Administrator role tabs" data-caption="Farmer and Administrator JWT role sign-in portal">Role Auth</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="mdagriimg/mdagro-admin.webp" data-alt="MD Agro Connect Admin Portal dashboard showing revenue, orders, catalog products, and farmer inquiries" data-caption="Admin portal dashboard with real-time store overview">Admin Portal</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="mdagriimg/mdagro-orders.webp" data-alt="MD Agro Connect Orders Management view with Pending, Confirmed, Dispatched, and Delivered filters" data-caption="Order tracking and admin dispatch workflow">Orders</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="mdagriimg/mdagro-inventory.webp" data-alt="MD Agro Connect Stock Inventory manager for seeds, stock status badges, and unit restocking" data-caption="Stock inventory management for seeds, fertilizers, and pesticides">Inventory</button>
+              </div>
+            </div>
+            <span class="work-card-dim" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- 03 / 06 Sarthi AI -->
+          <article class="work-card project-card" data-category="ai-ml full-stack">
+            <div class="work-card-in">
+            <div class="work-card-info">
+              <div class="work-card-top">
+                <span class="work-index">03 / 06</span>
+                <span class="work-badge">AI / ML · Public Services</span>
+              </div>
+              <h3>Sarthi AI (BharatAI): Government Scheme Navigator</h3>
+              <p class="project-problem">
+                Citizens miss welfare and scholarship schemes they qualify for.
+              </p>
+              <ul class="project-bullets">
+                <li>Matches central and state schemes using age, state, income, category, and education.</li>
+                <li>Explainable AI panel with step-by-step reasoning, confidence scores, and a &ldquo;Why Not Eligible?&rdquo; breakdown.</li>
+                <li>Document-readiness checklist and fraud/scam ad detection.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>React.js</li>
+                <li>Tailwind</li>
+                <li>Framer Motion</li>
+                <li>Node.js/FastAPI</li>
+                <li>Gemini API</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://sarthiai-ebon.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-pill-accent magnetic">
+                  <span>Live demo</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </a>
+                <a href="https://github.com/harshalborase202/Sarthi_AI" target="_blank" rel="noopener noreferrer" class="btn-card magnetic">GitHub</a>
+              </div>
+            </div>
+
+            <div class="work-card-media">
+              <div class="media-frame media-frame--contain media-frame--sarthi" tabindex="0" role="button" aria-label="Click to expand Sarthi AI screenshot preview">
+                <img
+                  id="sarthi-preview-img"
+                  src="sarthiimg/sarthi-home.webp"
+                  alt="Sarthi AI landing hero reading Discover every government scheme you qualify for transparently and instantly"
+                  width="1024"
+                  height="463"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="media-switcher" role="group" aria-label="Switch Sarthi AI screen preview">
+                <button type="button" class="media-tab is-active" aria-pressed="true" data-img="sarthiimg/sarthi-home.webp" data-alt="Sarthi AI landing hero reading Discover every government scheme you qualify for transparently and instantly">Landing UI</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="sarthiimg/sarthi-tree.webp" data-alt="Sarthi AI interactive eligibility decision tree for PM Vidyalaxmi Scheme showing 4 verification steps">Eligibility Tree</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="sarthiimg/sarthi-voice.webp" data-alt="Sarthi AI multilingual voice and scheme assistant supporting English, Hindi, and Marathi">Voice Assistant</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="sarthiimg/sarthi-memory.webp" data-alt="Sarthi AI Memory Center tracking saved scheme lookups and privacy preferences">Memory Center</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="sarthiimg/sarthi-showcase.webp" data-alt="Sarthi AI four-screen showcase displaying scheme discovery landing hero, interactive eligibility decision tree, voice assistant, and memory center">All Screens</button>
+              </div>
+            </div>
+            <span class="work-card-dim" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- 04 / 06 Rural Women Health Screening -->
+          <article class="work-card work-card--tinted project-card" data-category="ai-ml data-science full-stack">
+            <div class="work-card-in">
+            <div class="work-card-info">
+              <div class="work-card-top">
+                <span class="work-index">04 / 06</span>
+                <span class="work-badge">Data Science · Healthcare</span>
+              </div>
+              <h3>AI-Based Rural Women Health Screening &amp; Teleconsultation Platform</h3>
+              <p class="project-problem">
+                Rural women have limited access to specialists for early PCOS/PCOD screening.
+              </p>
+              <ul class="project-bullets">
+                <li>ML risk-prediction pipeline trained on public medical datasets for early screening.</li>
+                <li>My role: preprocessing, feature selection, model training, and evaluation.</li>
+                <li>Teleconsultation workflow so flagged women can connect with doctors remotely.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>scikit-learn</li>
+                <li>FastAPI</li>
+                <li>React</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com/harshalborase202" target="_blank" rel="noopener noreferrer" class="btn-pill-dark magnetic">
+                  <span>GitHub</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="work-card-media">
+              <div class="arch-preview arch-preview--pcos">
+                <div class="arch-preview-head">
+                  <span class="arch-dot"></span><span class="arch-dot"></span><span class="arch-dot"></span>
+                  <span class="arch-title">Screening Pipeline · Team of 2</span>
+                </div>
+                <ol class="arch-steps">
+                  <li><span>01</span><div><strong>Data Preprocessing</strong><small>Public medical dataset cleaning &amp; normalization</small></div></li>
+                  <li><span>02</span><div><strong>Feature Selection</strong><small>Selecting clinical predictors for PCOS/PCOD risk</small></div></li>
+                  <li><span>03</span><div><strong>scikit-learn Model</strong><small>Risk classification &amp; evaluation via FastAPI</small></div></li>
+                  <li><span>04</span><div><strong>Teleconsultation</strong><small>Flagged patients connected to remote clinicians</small></div></li>
+                </ol>
+              </div>
+            </div>
+            <span class="work-card-dim" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- 05 / 06 IntelliFood -->
+          <article class="work-card project-card" data-category="ai-ml full-stack">
+            <div class="work-card-in">
+            <div class="work-card-info">
+              <div class="work-card-top">
+                <span class="work-index">05 / 06</span>
+                <span class="work-badge">AI / ML · Web App</span>
+              </div>
+              <h3>IntelliFood: AI-Powered Food Analyzer</h3>
+              <p class="project-problem">
+                Packaged food labels are hard to interpret quickly for everyday dietary decisions.
+              </p>
+              <ul class="project-bullets">
+                <li>Analyzes food ingredients from product information.</li>
+                <li>Classifies health safety for quick evaluation.</li>
+                <li>Provides AI-based dietary recommendations.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Responsive web app</li>
+                <li>Deployed on GitHub Pages</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://harshalborase202.github.io/intellifood/" target="_blank" rel="noopener noreferrer" class="btn-pill-accent magnetic">
+                  <span>Live demo</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="work-card-media">
+              <div class="media-frame media-frame--contain media-frame--intellifood" tabindex="0" role="button" aria-label="Click to expand IntelliFood screenshot preview">
+                <img
+                  id="intellifood-preview-img"
+                  src="intellifoodimg/intellifood-home.webp"
+                  alt="IntelliFood hero screen reading Understand Your Food Ingredients Instantly with Start Analyzing call to action"
+                  width="1024"
+                  height="479"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="media-switcher" role="group" aria-label="Switch IntelliFood screen preview">
+                <button type="button" class="media-tab is-active" aria-pressed="true" data-img="intellifoodimg/intellifood-home.webp" data-alt="IntelliFood hero screen reading Understand Your Food Ingredients Instantly with Start Analyzing call to action">Landing UI</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="intellifoodimg/intellifood-analyzer.webp" data-alt="IntelliFood Analyze Ingredients screen with Upload Image, Paste Text, gallery upload, and camera scan options">Analyzer</button>
+                <button type="button" class="media-tab" aria-pressed="false" data-img="intellifoodimg/intellifood-showcase.webp" data-alt="IntelliFood landing hero, AI ingredient analyzer upload screen, and packaged label analysis workflow">All Screens</button>
+              </div>
+            </div>
+            <span class="work-card-dim" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- 06 / 06 CIVIQ-AI -->
+          <article class="work-card work-card--tinted project-card" data-category="ai-ml full-stack">
+            <div class="work-card-in">
+            <div class="work-card-info">
+              <div class="work-card-top">
+                <span class="work-index">06 / 06</span>
+                <span class="work-badge">Civic AI · DIPEX 2026</span>
+              </div>
+              <h3>CIVIQ-AI: AI-Powered Unified Civic Intelligence Platform</h3>
+              <p class="project-problem">
+                Traditional civic complaint workflows are manual and slow, lacking automated verification and transparent priority tracking.
+              </p>
+              <ul class="project-bullets">
+                <li>Developed an AI-powered civic complaint management platform to automate complaint classification and improve grievance resolution.</li>
+                <li>Implemented NLP-based complaint categorization and AI-based image validation to filter irrelevant or potentially fake complaint evidence.</li>
+                <li>Designed a dynamic priority scoring mechanism based on verified image evidence, public engagement, and complaint delays.</li>
+                <li>Proposed an interactive authority dashboard for complaint tracking, prioritization, and transparent status updates.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>Machine Learning</li>
+                <li>NLP</li>
+                <li>AI</li>
+                <li>SQLite</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://github.com/harshalborase202" target="_blank" rel="noopener noreferrer" class="btn-pill-dark magnetic">
+                  <span>GitHub</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="work-card-media">
+              <figure class="media-figure">
+                <div class="media-frame media-frame--contain media-frame--civiq" tabindex="0" role="button" aria-label="Click to expand CIVIQ-AI screenshot preview">
+                  <img
+                    src="civiqimg/civiq-landing.webp"
+                    alt="CIVIQ-AI unified civic intelligence landing page mockup showing NLP auto-classification, AI image validation, priority score, and authority status tracker"
+                    width="1344"
+                    height="756"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption class="media-caption">Landing page concept featuring NLP classification, evidence validation, and priority scoring</figcaption>
+              </figure>
+            </div>
+            <span class="work-card-dim" aria-hidden="true"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Things I Build Well (Interactive Indexed Dock) -->
+    <section id="capabilities" class="section cap-section" aria-labelledby="capabilities-title">
+      <div class="container">
+        <div class="section-header cap-header">
+          <h2 id="capabilities-title" class="clip-heading cap-heading">Five things I build well</h2>
+          <div class="cap-head-meta">
+            <p>From data preprocessing and AI workflows to full-stack production web applications.</p>
+            <a class="cap-all-link" href="#projects">Explore all 6 projects ↑</a>
+          </div>
+        </div>
+
+        <div class="ix-wrap">
+          <div class="ix" data-ix>
+            <span class="ix-hl" aria-hidden="true"></span>
+
+            <a class="ix-r" href="#projects" data-filter-target="full-stack" data-i="0">
+              <span class="ix-k">01</span>
+              <img class="ix-thumb" src="capabilities/cap-01-fullstack.webp" alt="" width="64" height="80" loading="lazy" decoding="async">
+              <h3>Full-Stack Web Apps</h3>
+              <p>End-to-end interfaces and APIs built with React, TypeScript, Java, Spring Boot, FastAPI, Node.js, PostgreSQL, MySQL, and MongoDB.</p>
+            </a>
+
+            <a class="ix-r" href="#projects" data-filter-target="ai-ml" data-i="1">
+              <span class="ix-k">02</span>
+              <img class="ix-thumb" src="capabilities/cap-02-genai.webp" alt="" width="64" height="80" loading="lazy" decoding="async">
+              <h3>Applied Generative AI</h3>
+              <p>GenAI and RAG workflows, multilingual Gemini API interviews, explainable scheme matching, and clinical extraction.</p>
+            </a>
+
+            <a class="ix-r" href="#projects" data-filter-target="ai-ml" data-i="2">
+              <span class="ix-k">03</span>
+              <img class="ix-thumb" src="capabilities/cap-03-healthcare.webp" alt="" width="64" height="80" loading="lazy" decoding="async">
+              <h3>Healthcare Systems</h3>
+              <p>Hospital OPD patient intake kiosks, prescription OCR timelines, and pre-consultation clinician summaries.</p>
+            </a>
+
+            <a class="ix-r" href="#projects" data-filter-target="agri-tech" data-i="3">
+              <span class="ix-k">04</span>
+              <img class="ix-thumb" src="capabilities/cap-04-agritech.webp" alt="" width="64" height="80" loading="lazy" decoding="async">
+              <h3>Agri-Tech &amp; Commerce</h3>
+              <p>Catalog filters, English/Marathi toggles, dynamic UPI QR checkout, order tracking, and role-based dispatch.</p>
+            </a>
+
+            <a class="ix-r" href="#projects" data-filter-target="data-science" data-i="4">
+              <span class="ix-k">05</span>
+              <img class="ix-thumb" src="capabilities/cap-05-mldata.webp" alt="" width="64" height="80" loading="lazy" decoding="async">
+              <h3>ML &amp; Data Pipelines</h3>
+              <p>Dataset preprocessing, feature selection, scikit-learn classification, and teleconsultation risk screening.</p>
+            </a>
+          </div>
+
+          <div class="dock" aria-hidden="true">
+            <img src="capabilities/cap-01-fullstack.webp" alt="" width="1080" height="1440" loading="lazy" decoding="async" class="on">
+            <img src="capabilities/cap-02-genai.webp" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+            <img src="capabilities/cap-03-healthcare.webp" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+            <img src="capabilities/cap-04-agritech.webp" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+            <img src="capabilities/cap-05-mldata.webp" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+            <span class="dock-count" data-dock-n>01 / 05</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About (Editorial Photo + Dark Resume Card + Timeline + Skills Marquee) -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="about-title" class="clip-heading">About</h2>
+            <p class="section-intro">Background, journey timeline, technical skills, and certifications.</p>
+          </div>
+        </div>
+
+        <div class="about-editorial-intro">
+          <div class="about-photo-frame">
+            <img src="photo.jpg" alt="Harshal Borase" width="640" height="643" loading="lazy" decoding="async">
+          </div>
+          <div class="card about-narrative-card">
+            <h3 class="about-headline">I&rsquo;m Harshal. I care about <span class="accent-word">real-world impact.</span></h3>
+            <p>
+              I build full-stack web apps and applied AI tools, from data preprocessing and model evaluation to FastAPI backends and React interfaces.
+              Healthcare and public-service problems interest me because practical tools for patient intake, screening, and scheme discovery save real time for doctors and citizens.
+            </p>
+            <p>
+              I am in my third year of B.E. Information Technology at Sanjivani College of Engineering and work with the Student Alumni Relations Council.
+              I am looking for AI/ML, Data Science, or Software Developer internships where I can ship reliable features and learn from an engineering team.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="card card-dark resume-feature-card">
+            <p class="dark-kicker">My resume</p>
+            <h3>Third-year IT student building full-stack and Generative AI products.</h3>
+            <p class="dark-copy">
+              B.E. Information Technology at Sanjivani College of Engineering, Kopargaon (CGPA 8.97).
+              Shipped 6 projects across healthcare intake, agri-commerce, welfare navigation, ML screening, food analysis, and civic intelligence.
+            </p>
+            <div class="dark-actions">
+              <a href="resume.pdf" class="btn-pill-accent magnetic" download="Harshal_Borase_Resume.pdf">
+                <span>Download CV</span>
+                <span class="btn-arrow-circle" aria-hidden="true">→</span>
+              </a>
+              <span class="dark-meta">PDF · 1 page · Kopargaon, Maharashtra</span>
+            </div>
+          </div>
+
+          <div class="card timeline-card">
+            <h3>Timeline</h3>
+            <div class="timeline-wrapper">
+              <div class="timeline-track-line" aria-hidden="true"></div>
+              <div class="timeline-progress-line" id="timeline-progress-line" aria-hidden="true"></div>
+              <ol class="timeline-list">
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <span class="timeline-date">2024 to Present</span>
+                  <p class="timeline-detail">B.E. Information Technology, Sanjivani College of Engineering, CGPA 8.97</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <span class="timeline-date">2025 to Present</span>
+                  <p class="timeline-detail">Member, Student Alumni Relations Council (SARC)</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <span class="timeline-date">7&ndash;8 August 2026</span>
+                  <p class="timeline-detail">Participant, 24-Hour Hackathon for Human-Centred Design of LLM Interfaces &mdash; IIIT Pune (ACM SIGCHI Student Chapter, with IIT Bombay ACM SIGCHI)</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <span class="timeline-date">2026</span>
+                  <p class="timeline-detail">Second Round Qualifier &amp; Participant, DIPEX 2026 &mdash; State-Level Exhibition-cum-Competition (Open Innovation &middot; Software)</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <span class="timeline-date">August 2025</span>
+                  <p class="timeline-detail">Virtual Internship &mdash; GenAI Powered Data Analytics Job Simulation, Tata (Forage)</p>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <span class="timeline-date">Schooling</span>
+                  <p class="timeline-detail">HSC 2024: 80.83% | SSC 2022: 91%</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills: dual-row opposite-direction marquee -->
+        <div class="about-subsection">
+          <h3 class="subsection-title clip-heading">Skills</h3>
+          <div class="card skills-marquee-card">
+            <div class="skills-marquee-row" data-direction="left">
+              <ul class="skills-marquee-track" aria-label="Frontend, Backend, and Database skills">
+                <li class="skill-chip"><span class="skill-cat">Frontend</span> React</li>
+                <li class="skill-chip"><span class="skill-cat">Frontend</span> JavaScript</li>
+                <li class="skill-chip"><span class="skill-cat">Frontend</span> TypeScript</li>
+                <li class="skill-chip"><span class="skill-cat">Frontend</span> Tailwind CSS</li>
+                <li class="skill-chip"><span class="skill-cat">Frontend</span> Vite</li>
+                <li class="skill-chip"><span class="skill-cat">Frontend</span> Framer Motion</li>
+                <li class="skill-chip"><span class="skill-cat">Frontend</span> HTML5 / CSS3</li>
+                <li class="skill-chip"><span class="skill-cat">Backend</span> Java</li>
+                <li class="skill-chip"><span class="skill-cat">Backend</span> Spring Boot</li>
+                <li class="skill-chip"><span class="skill-cat">Backend</span> FastAPI</li>
+                <li class="skill-chip"><span class="skill-cat">Backend</span> Node.js / Express</li>
+                <li class="skill-chip"><span class="skill-cat">Backend</span> Flask</li>
+                <li class="skill-chip"><span class="skill-cat">Backend</span> REST APIs</li>
+                <li class="skill-chip"><span class="skill-cat">Database</span> PostgreSQL</li>
+                <li class="skill-chip"><span class="skill-cat">Database</span> MySQL</li>
+                <li class="skill-chip"><span class="skill-cat">Database</span> MongoDB</li>
+                <li class="skill-chip"><span class="skill-cat">Database</span> Supabase / Firebase</li>
+                <li class="skill-chip"><span class="skill-cat">Database</span> SQLite</li>
+              </ul>
+            </div>
+
+            <div class="skills-marquee-row" data-direction="right">
+              <ul class="skills-marquee-track" aria-label="AI/ML, DevOps, and Tools skills">
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> Python</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> GenAI</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> RAG</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> Gemini API</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> NLP</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> scikit-learn</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> Explainable AI</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> Prompt Engineering</li>
+                <li class="skill-chip"><span class="skill-cat">AI/ML</span> OCR pipelines</li>
+                <li class="skill-chip"><span class="skill-cat">DevOps</span> Git</li>
+                <li class="skill-chip"><span class="skill-cat">DevOps</span> Docker</li>
+                <li class="skill-chip"><span class="skill-cat">DevOps</span> AWS</li>
+                <li class="skill-chip"><span class="skill-cat">DevOps</span> Vercel / Render</li>
+                <li class="skill-chip"><span class="skill-cat">Tools</span> GitHub</li>
+                <li class="skill-chip"><span class="skill-cat">Tools</span> Postman</li>
+                <li class="skill-chip"><span class="skill-cat">Tools</span> VS Code</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-subsection" id="internships">
+          <h3 class="subsection-title clip-heading">Internships</h3>
+          <article class="card hackathon-card">
+            <div class="hackathon-info">
+              <div class="work-card-top">
+                <span class="work-index">August 2025 &middot; Virtual Internship</span>
+                <span class="work-badge">Tata &middot; Forage</span>
+              </div>
+              <h4>GenAI Powered Data Analytics Job Simulation</h4>
+              <p class="hackathon-desc">
+                Completed practical analytics and Generative AI strategy tasks in the Tata Forage Virtual Job Simulation program (Certificate issued August 30, 2025).
+              </p>
+              <div class="hackathon-facts">
+                <div class="hackathon-fact">
+                  <span>Task 01 &middot; Analytics</span>
+                  <strong>Exploratory data analysis &amp; risk profiling</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Task 02 &middot; Modeling</span>
+                  <strong>Predicting delinquency with AI</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Task 03 &middot; Insights</span>
+                  <strong>Business report &amp; data storytelling</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Task 04 &middot; Strategy</span>
+                  <strong>AI-driven collections strategy design</strong>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Internship skills and domains">
+                <li>Virtual Internship</li>
+                <li>GenAI Data Analytics</li>
+                <li>Risk Profiling</li>
+                <li>Delinquency Prediction</li>
+                <li>Data Storytelling</li>
+                <li>Tata Forage</li>
+              </ul>
+            </div>
+
+            <div class="hackathon-gallery">
+              <figure class="hackathon-photo hackathon-photo--single hackathon-photo--cert" tabindex="0" role="button" aria-label="Hover or click to view full Tata Forage Certificate of Completion">
+                <img
+                  src="certimg/tata-forage-ai.webp"
+                  alt="Tata GenAI Powered Data Analytics Job Simulation Certificate of Completion awarded to Harshal Borase on August 30, 2025"
+                  width="1684"
+                  height="1190"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="hackathon-photo-body">
+                  <span class="hackathon-photo-kicker">Certificate &middot; Aug 30, 2025</span>
+                  <strong>Tata &middot; Forage Verification</strong>
+                  <p>Enrolment Code: qavDJjpyCMcT5wPGv. Hover or click to inspect complete certificate.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+
+        <div class="about-subsection">
+          <h3 class="subsection-title clip-heading">Hackathons &amp; Competitions</h3>
+          <div class="hackathon-list">
+          <article class="card hackathon-card">
+            <div class="hackathon-info">
+              <div class="work-card-top">
+                <span class="work-index">7&ndash;8 August 2026 &middot; 24 Hours</span>
+                <span class="work-badge">IIIT Pune &middot; ACM SIGCHI</span>
+              </div>
+              <h4>24-Hour Hackathon for Human-Centred Design of Large Language Model Interfaces</h4>
+              <p class="hackathon-desc">
+                Participated in a 24-hour on-site sprint solving real-world problems from a human-centred design perspective tailored for Large Language Model interfaces.
+              </p>
+              <div class="hackathon-facts">
+                <div class="hackathon-fact">
+                  <span>Venue</span>
+                  <strong>Indian Institute of Information Technology (IIIT) Pune</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Organizers</span>
+                  <strong>IIIT Pune &amp; IIT Bombay ACM SIGCHI</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Support</span>
+                  <strong>ACM SIGCHI Development Funds</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Role &amp; Focus</span>
+                  <strong>Participant &middot; Human-Centred LLM UX</strong>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Hackathon focus areas">
+                <li>Human-Centred Design</li>
+                <li>LLM Interfaces</li>
+                <li>24-Hour Hackathon</li>
+                <li>ACM SIGCHI</li>
+                <li>IIIT Pune</li>
+              </ul>
+            </div>
+
+            <div class="hackathon-gallery">
+              <figure class="hackathon-photo" tabindex="0" role="button" aria-label="Hover or click to view full IIIT Pune Event Banner photo">
+                <img
+                  src="hackathonimg/iiit-pune-banner.webp"
+                  alt="Harshal Borase standing beneath the ACM SIGCHI Hackathon banner at IIIT Pune"
+                  width="900"
+                  height="890"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="hackathon-photo-body">
+                  <span class="hackathon-photo-kicker">On-Site Venue &middot; 01</span>
+                  <strong>IIIT Pune Event Banner</strong>
+                  <p>24-hour sprint supported by ACM SIGCHI Development Funds ($600 prize pool), 7&ndash;8 Aug 2026.</p>
+                </figcaption>
+              </figure>
+              <figure class="hackathon-photo" tabindex="0" role="button" aria-label="Hover or click to view full Participant Pass and ACM SIGCHI Kit photo">
+                <img
+                  src="hackathonimg/iiit-pune-badge.webp"
+                  alt="Harshal Borase Participant badge and ACM SIGCHI hackathon kit from IIIT Pune"
+                  width="900"
+                  height="886"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="hackathon-photo-body">
+                  <span class="hackathon-photo-kicker">Credentials &middot; 02</span>
+                  <strong>Participant Pass &amp; Kit</strong>
+                  <p>Official participant ID for Harshal Borase &amp; ACM SIGCHI human-centred LLM design kit.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="card hackathon-card">
+            <div class="hackathon-info">
+              <div class="work-card-top">
+                <span class="work-index">2026 &middot; State-Level Competition</span>
+                <span class="work-badge">Qualified for Second Round &middot; Software</span>
+              </div>
+              <h4>DIPEX 2026 &ndash; State-Level Exhibition-cum-Competition</h4>
+              <p class="hackathon-desc">
+                Participated under the Open Innovation theme in the Software category, presenting an AI-powered civic intelligence solution for automating civic complaint management and public grievance resolution. Contributed across solution development, technical design, and live presentation.
+              </p>
+              <div class="hackathon-facts">
+                <div class="hackathon-fact">
+                  <span>Theme &amp; Track</span>
+                  <strong>Open Innovation &middot; Software</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Milestone</span>
+                  <strong>Qualified for Second Round</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Solution Focus</span>
+                  <strong>AI Civic Complaint Automation</strong>
+                </div>
+                <div class="hackathon-fact">
+                  <span>Contribution</span>
+                  <strong>Development, Design &amp; Pitch</strong>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="DIPEX 2026 highlights">
+                <li>Open Innovation</li>
+                <li>Software Category</li>
+                <li>Civic Intelligence AI</li>
+                <li>Round 2 Qualifier</li>
+                <li>Technical Presentation</li>
+              </ul>
+            </div>
+
+            <div class="hackathon-gallery">
+              <figure class="hackathon-photo hackathon-photo--single" tabindex="0" role="button" aria-label="Hover or click to view full DIPEX 2026 presentation photo">
+                <img
+                  src="hackathonimg/dipex-2026.webp"
+                  alt="Harshal Borase presenting the AI civic intelligence complaint resolution system slide at DIPEX 2026"
+                  width="687"
+                  height="776"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="hackathon-photo-body">
+                  <span class="hackathon-photo-kicker">Pitch &amp; Demo &middot; Round 2 Qualifier</span>
+                  <strong>DIPEX 2026 Project Presentation</strong>
+                  <p>Presenting the proposed AI civic complaint workflow and technical architecture during competition evaluation. Hover or click to view complete image.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+          </div>
+        </div>
+
+        <div class="about-subsection">
+          <h3 class="subsection-title clip-heading">Certifications</h3>
+          <div class="card certifications-card">
+            <ul class="certifications-list">
+              <li>NPTEL E-Business &mdash; Elite Certificate by IIT</li>
+              <li>Data Structures &amp; Algorithms in Java by Pratik Singhal (Udemy)</li>
+              <li>Tata &mdash; GenAI Powered Data Analytics Job Simulation (Forage Virtual Internship)</li>
+              <li>NPTEL Data Structures using Java</li>
+              <li>NPTEL Employability Communication</li>
+              <li>Udemy Complete Web Development Course (97 hours)</li>
+              <li>Top 25% Performer (Coder Kesari 2K25)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="section" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="blog-title" class="clip-heading">Blog</h2>
+            <p class="section-intro">Draft outlines on building AI tools for healthcare and public services.</p>
+          </div>
+        </div>
+
+        <div class="blog-list">
+          <article class="card blog-card">
+            <div class="card-meta">
+              <span class="draft-badge">Draft</span>
+              <span>Dec 2026</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span>5 min read</span>
+            </div>
+            <h3>
+              <button type="button" class="blog-trigger" data-post="medikiosk">
+                How I built MediKiosk after a field visit to a government hospital OPD
+              </button>
+            </h3>
+            <p class="card-copy blog-excerpt">
+              Notes from observing 2–5 minute OPD consultations in Kopargaon and designing a voice-first clinical intake flow with Gemini and OCR.
+            </p>
+            <button type="button" class="text-link blog-trigger" data-post="medikiosk">View outline</button>
+          </article>
+
+          <article class="card blog-card">
+            <div class="card-meta">
+              <span class="draft-badge">Draft</span>
+              <span>Dec 2026</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span>4 min read</span>
+            </div>
+            <h3>
+              <button type="button" class="blog-trigger" data-post="sarthi">
+                Building an explainable eligibility engine for government schemes
+              </button>
+            </h3>
+            <p class="card-copy blog-excerpt">
+              Why matching citizens to welfare schemes needs transparent rule checks, confidence indicators, and a clear &ldquo;Why Not Eligible?&rdquo; breakdown.
+            </p>
+            <button type="button" class="text-link blog-trigger" data-post="sarthi">View outline</button>
+          </article>
+
+          <article class="card blog-card">
+            <div class="card-meta">
+              <span class="draft-badge">Draft</span>
+              <span>Dec 2026</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span>4 min read</span>
+            </div>
+            <h3>
+              <button type="button" class="blog-trigger" data-post="pcos">
+                What I learned training a PCOS risk-prediction model on public datasets
+              </button>
+            </h3>
+            <p class="card-copy blog-excerpt">
+              Lessons from preprocessing, feature selection, and evaluating scikit-learn baselines for early screening and teleconsultation.
+            </p>
+            <button type="button" class="text-link blog-trigger" data-post="pcos">View outline</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="contact-title" class="clip-heading">Contact</h2>
+            <p class="section-intro">Open to internships and fresher roles in AI/ML, Data Science and Full-Stack.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card card-dark contact-info-card">
+            <p class="dark-kicker">Direct channels</p>
+            <h3>Your next internship hire starts with <span class="dark-accent">one short email.</span></h3>
+            <p class="dark-copy">
+              I reply fastest by email. Share a role description, project brief, or repository link and I will respond promptly.
+            </p>
+
+            <dl class="contact-details contact-details--dark">
+              <div class="contact-row">
+                <dt>Email</dt>
+                <dd class="email-row">
+                  <a href="mailto:harshalborse202@gmail.com">harshalborse202@gmail.com</a>
+                  <button type="button" id="copy-email" class="copy-btn">Copy</button>
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt>Mobile</dt>
+                <dd class="email-row">
+                  <a href="tel:+919359421867">+91 9359421867</a>
+                  <button type="button" id="copy-phone" class="copy-btn">Copy</button>
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/harshalborase202" target="_blank" rel="noopener noreferrer">github.com/harshalborase202</a></dd>
+              </div>
+              <div class="contact-row">
+                <dt>LinkedIn</dt>
+                <dd><a href="https://linkedin.com/in/harshal-borase-340081340" target="_blank" rel="noopener noreferrer">linkedin.com/in/harshal-borase-340081340</a></dd>
+              </div>
+              <div class="contact-row">
+                <dt>Location</dt>
+                <dd>Kopargaon, Maharashtra</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form id="contact-form" class="card contact-form" novalidate>
+            <h3>Send a message</h3>
+            <div class="form-field">
+              <label for="sender-name">Name</label>
+              <input type="text" id="sender-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="sender-email">Email</label>
+              <input type="email" id="sender-email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn-pill-accent magnetic">
+                <span>Compose email</span>
+                <span class="btn-arrow-circle" aria-hidden="true">→</span>
+              </button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--editorial">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-col">
+          <p class="footer-avail">AVAILABLE FOR INTERNSHIPS</p>
+          <a href="mailto:harshalborse202@gmail.com" class="footer-email">harshalborse202@gmail.com</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-label">Links</p>
+          <ul class="footer-links" aria-label="Social links">
+            <li><a href="https://github.com/harshalborase202" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/harshal-borase-340081340" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:harshalborse202@gmail.com">Email</a></li>
+            <li><a href="tel:+919359421867">+91 9359421867</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col--right">
+          <a href="#home" class="footer-top-btn">Back to top ↑</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <span class="footer-wordmark">Harshal</span>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Harshal Borase · Kopargaon, Maharashtra</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Individual post reader template -->
+  <dialog id="post-dialog" class="post-dialog" aria-labelledby="dialog-title">
+    <article class="dialog-inner post-template">
+      <div class="dialog-header">
+        <p id="dialog-meta" class="post-template-meta"></p>
+        <button type="button" id="dialog-close" class="icon-button" aria-label="Close post">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6l-12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <header class="post-template-header">
+        <h3 id="dialog-title"></h3>
+        <p id="dialog-lead" class="post-template-lead"></p>
+      </header>
+      <div id="dialog-body" class="dialog-body post-template-body"></div>
+      <footer class="post-template-footer">
+        <p>Harshal Borase · Draft outline</p>
+      </footer>
+    </article>
+  </dialog>
+
+  <!-- Full-size photo hover/click preview -->
+  <div id="photo-preview" class="photo-preview" aria-hidden="true">
+    <div class="photo-preview-frame">
+      <img id="photo-preview-img" src="" alt="">
+      <p id="photo-preview-cap" class="photo-preview-cap"></p>
+    </div>
+  </div>
+
+  <!-- GSAP + ScrollTrigger via CDN (lightweight, non-blocking) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
