@@ -9,7 +9,7 @@
   var hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
 
   function qs(sel, parent) { return (parent || doc).querySelector(sel); }
-  function qsa(sel, parent) { return (parent || doc).querySelectorAll(sel); }
+  function qsa(sel, parent) { return Array.prototype.slice.call((parent || doc).querySelectorAll(sel)); }
 
   var POSTS = {
     medikiosk: {

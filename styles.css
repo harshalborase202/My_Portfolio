@@ -598,8 +598,9 @@ a:hover {
   padding: 0;
   margin: 0;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .hero-social-mini a {
@@ -965,9 +966,10 @@ a:hover {
 
 .work-card-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px 12px;
   margin-bottom: 10px;
 }
 
@@ -2048,6 +2050,11 @@ h3 .blog-trigger:hover {
   font-size: 0.95rem;
 }
 
+.contact-row dd a,
+.footer-email {
+  overflow-wrap: anywhere;
+}
+
 .email-row {
   display: flex;
   flex-wrap: wrap;
@@ -2812,8 +2819,13 @@ h3 .blog-trigger:hover {
     padding: calc(var(--header-height) + 10px) 8px 24px;
   }
 
+  .hero-stage {
+    min-height: 500px;
+    padding: 18px;
+  }
+
   .hero-wordmark {
-    font-size: clamp(3rem, 19cqw, 4.4rem);
+    font-size: clamp(2.55rem, 17.5cqw, 4.4rem);
   }
 
   .hero-character-slot {
@@ -2822,10 +2834,47 @@ h3 .blog-trigger:hover {
   }
 
   .hero-stage-footer {
-    padding-top: 150px;
-    background: linear-gradient(to top, rgba(169, 27, 27, 0.92) 45%, rgba(169, 27, 27, 0));
-    margin: auto -20px -20px;
-    padding: 64px 20px 20px;
+    background: linear-gradient(to top, rgba(169, 27, 27, 0.94) 52%, rgba(169, 27, 27, 0));
+    margin: auto -18px -18px;
+    padding: 64px 18px 18px;
+  }
+
+  [data-theme="dark"] .hero-stage-footer {
+    background: linear-gradient(to top, rgba(123, 19, 23, 0.94) 52%, rgba(123, 19, 23, 0));
+  }
+
+  .hero-aside {
+    margin: 0 10px 10px;
+    padding: 18px;
+  }
+
+  .media-tab {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .arch-preview {
+    min-height: 0;
+    padding: 14px;
+  }
+
+  .photo-preview {
+    padding: 14px;
+  }
+
+  .photo-preview-frame,
+  .photo-preview.is-wide .photo-preview-frame {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .photo-preview-frame img {
+    max-height: 78svh;
+  }
+
+  .form-field input,
+  .form-field textarea {
+    font-size: 1rem;
   }
 
   .section {
@@ -2838,5 +2887,29 @@ h3 .blog-trigger:hover {
 
   .dialog-inner {
     padding: 22px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hackathon-photo,
+  .hackathon-photo--single {
+    grid-template-columns: 92px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .hackathon-photo img,
+  .hackathon-photo--single img {
+    width: 92px;
+    height: 92px;
+  }
+
+  .hackathon-photo--cert {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .hackathon-photo--cert img {
+    width: 100%;
+    height: auto;
   }
 }
